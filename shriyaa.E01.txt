@@ -1,0 +1,141 @@
+﻿Created By Exterro® FTK® Imager 8.2.0.26 
+
+Case Information: 
+Acquired using: ADI8.2.0.26
+Case Number:  
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for E:\My_Forensic_Project\shriyaa:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Logical
+[Drive Geometry]
+ Bytes per Sector: 512
+ Sector Count: 332,765,184
+[Physical Drive Information]
+ Removable drive: False
+ Source data size: 162483 MB
+ Sector count:    332765184
+[Computed Hashes]
+ MD5 checksum:    da5a3968e321f7e28608ae7e2d21bf19
+ SHA1 checksum:   0e914b554d9036ad258667302df407045b144f92
+
+Image Information:
+ Acquisition started:   Wed Dec  3 11:01:21 2025
+ Acquisition finished:  Wed Dec  3 11:15:27 2025
+ Segment list:
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E01
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E02
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E03
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E04
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E05
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E06
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E07
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E08
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E09
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E10
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E11
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E12
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E13
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E14
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E15
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E16
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E17
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E18
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E19
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E20
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E21
+  C:\Users\M.N.SHRIYAA\Downloads\shriyaa.E22
+  E:\My_Forensic_Project\shriyaa.E23
+  E:\My_Forensic_Project\shriyaa.E24
+  E:\My_Forensic_Project\shriyaa.E25
+  E:\My_Forensic_Project\shriyaa.E26
+  E:\My_Forensic_Project\shriyaa.E27
+  E:\My_Forensic_Project\shriyaa.E28
+  E:\My_Forensic_Project\shriyaa.E29
+  E:\My_Forensic_Project\shriyaa.E30
+  E:\My_Forensic_Project\shriyaa.E31
+  E:\My_Forensic_Project\shriyaa.E32
+  E:\My_Forensic_Project\shriyaa.E33
+  E:\My_Forensic_Project\shriyaa.E34
+  E:\My_Forensic_Project\shriyaa.E35
+  E:\My_Forensic_Project\shriyaa.E36
+  E:\My_Forensic_Project\shriyaa.E37
+  E:\My_Forensic_Project\shriyaa.E38
+  E:\My_Forensic_Project\shriyaa.E39
+  E:\My_Forensic_Project\shriyaa.E40
+  E:\My_Forensic_Project\shriyaa.E41
+  E:\My_Forensic_Project\shriyaa.E42
+  E:\My_Forensic_Project\shriyaa.E43
+  E:\My_Forensic_Project\shriyaa.E44
+  E:\My_Forensic_Project\shriyaa.E45
+  E:\My_Forensic_Project\shriyaa.E46
+  E:\My_Forensic_Project\shriyaa.E47
+  E:\My_Forensic_Project\shriyaa.E48
+  E:\My_Forensic_Project\shriyaa.E49
+  E:\My_Forensic_Project\shriyaa.E50
+  E:\My_Forensic_Project\shriyaa.E51
+  E:\My_Forensic_Project\shriyaa.E52
+  E:\My_Forensic_Project\shriyaa.E53
+  E:\My_Forensic_Project\shriyaa.E54
+  E:\My_Forensic_Project\shriyaa.E55
+  E:\My_Forensic_Project\shriyaa.E56
+  E:\My_Forensic_Project\shriyaa.E57
+  E:\My_Forensic_Project\shriyaa.E58
+  E:\My_Forensic_Project\shriyaa.E59
+  E:\My_Forensic_Project\shriyaa.E60
+  E:\My_Forensic_Project\shriyaa.E61
+  E:\My_Forensic_Project\shriyaa.E62
+  E:\My_Forensic_Project\shriyaa.E63
+  E:\My_Forensic_Project\shriyaa.E64
+  E:\My_Forensic_Project\shriyaa.E65
+  E:\My_Forensic_Project\shriyaa.E66
+  E:\My_Forensic_Project\shriyaa.E67
+  E:\My_Forensic_Project\shriyaa.E68
+  E:\My_Forensic_Project\shriyaa.E69
+  E:\My_Forensic_Project\shriyaa.E70
+  E:\My_Forensic_Project\shriyaa.E71
+  E:\My_Forensic_Project\shriyaa.E72
+  E:\My_Forensic_Project\shriyaa.E73
+  E:\My_Forensic_Project\shriyaa.E74
+  E:\My_Forensic_Project\shriyaa.E75
+  E:\My_Forensic_Project\shriyaa.E76
+  E:\My_Forensic_Project\shriyaa.E77
+  E:\My_Forensic_Project\shriyaa.E78
+  E:\My_Forensic_Project\shriyaa.E79
+  E:\My_Forensic_Project\shriyaa.E80
+  E:\My_Forensic_Project\shriyaa.E81
+  E:\My_Forensic_Project\shriyaa.E82
+  E:\My_Forensic_Project\shriyaa.E83
+  E:\My_Forensic_Project\shriyaa.E84
+  E:\My_Forensic_Project\shriyaa.E85
+  E:\My_Forensic_Project\shriyaa.E86
+  E:\My_Forensic_Project\shriyaa.E87
+  E:\My_Forensic_Project\shriyaa.E88
+  E:\My_Forensic_Project\shriyaa.E89
+  E:\My_Forensic_Project\shriyaa.E90
+  E:\My_Forensic_Project\shriyaa.E91
+  E:\My_Forensic_Project\shriyaa.E92
+  E:\My_Forensic_Project\shriyaa.E93
+  E:\My_Forensic_Project\shriyaa.E94
+  E:\My_Forensic_Project\shriyaa.E95
+  E:\My_Forensic_Project\shriyaa.E96
+  E:\My_Forensic_Project\shriyaa.E97
+  E:\My_Forensic_Project\shriyaa.E98
+  E:\My_Forensic_Project\shriyaa.E99
+  E:\My_Forensic_Project\shriyaa.EAA
+  E:\My_Forensic_Project\shriyaa.EAB
+  E:\My_Forensic_Project\shriyaa.EAC
+  E:\My_Forensic_Project\shriyaa.EAD
+  E:\My_Forensic_Project\shriyaa.EAE
+  E:\My_Forensic_Project\shriyaa.EAF
+  E:\My_Forensic_Project\shriyaa.EAG
+  E:\My_Forensic_Project\shriyaa.EAH
+  E:\My_Forensic_Project\shriyaa.EAI
+  E:\My_Forensic_Project\shriyaa.EAJ
